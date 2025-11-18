@@ -1,0 +1,14 @@
+<h1>My tasks</h1>
+<%# liste des taches %>
+
+<ul>
+
+  <% @tasks.each do |task| %>
+    <li>
+      <%= link_to task.title, task_path(task.id) %>
+      <%= link_to "+ Edit", edit_task_path(task), class: "btn btn-sm btn-secondary" %>
+    </li>
+  <% end %>
+</ul>
+
+<%= link_to "+ Add a new task", new_task_path %>
