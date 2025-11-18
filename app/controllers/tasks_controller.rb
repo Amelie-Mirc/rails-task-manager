@@ -25,7 +25,6 @@ class TasksController < ApplicationController
     @task = Task.find(params[:id])
     @task.update(task_params)
     redirect_to task_path(@task)
-    var="12"
   end
 
   def destroy
